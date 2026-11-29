@@ -14,7 +14,7 @@
 
 ### 🛠️ Languages and Tools
 <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,typescript,react,tailwind,bootstrap,cs,python,dotnet,visualstudio,vscode,git,github,azure,mysql,sqlite,postgresql" />
+<img src="https://skillicons.dev/icons?i=html,css,js,typescript,react,tailwind,bootstrap,cs,python,dotnet,visualstudio,vscode,git,github,azure,mysql,sqlite,postgresql,vba,postman,colab,excel,huggingface,streamlit" />
 </p>
 
 ---
@@ -66,10 +66,10 @@ A Microcontroller made in Xlinx and MPLAB. I convert a mips that I have made pre
 
 ---
 
-### 🎯 Goals for 2025
+### 🎯 Goals for 2026
 - Build an AI-powered recommendation system  
 - Contribute to open-source .NET and Python projects  
-- Get an internship in software development or Machine Learning
+- Build various AI projects
 
 ---
 
