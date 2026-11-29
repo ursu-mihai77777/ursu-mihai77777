@@ -14,7 +14,7 @@
 
 ### 🛠️ Languages and Tools
 <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,typescript,react,tailwind,bootstrap,cs,python,dotnet,visualstudio,vscode,git,github,azure,mysql,sqlite,postgresql,vba,postman,colab,excel,huggingface,streamlit" />
+<img src="https://skillicons.dev/icons?i=html,css,js,typescript,react,tailwind,bootstrap,cs,python,dotnet,visualstudio,vscode,git,github,azure,mysql,sqlite,postgresql,vba,postman,colab,excel,streamlit" />
 </p>
 
 ---
